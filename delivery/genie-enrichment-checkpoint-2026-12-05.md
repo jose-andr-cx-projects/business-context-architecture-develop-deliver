@@ -1,6 +1,6 @@
 # Business context enrichment — checkpoint
 
-Date: 2026-12-05. Status: paused at T04; exploratory, not approved for production. Resume Monday 2026-12-07.
+Date: 2026-12-05. Historical checkpoint: paused at T04 at the time of writing; exploratory, not approved for production. **Superseded for current status by [14 December exploratory closure](genie-enrichment-closure-2026-12-14.md).** The instructions below are historical, not current next steps.
 
 ## Strategic intent
 Demonstrate how existing analytical infrastructure can be enriched with portable, governed CX business knowledge to improve customer opportunity viability decisions. CX owns business meaning; the data platform enables consumption. Avoid making unified identity a prerequisite for aggregate strategic analysis.
