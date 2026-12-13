@@ -16,5 +16,6 @@ This repository is a **new Bitbucket-ready CoM project structure staged in GitHu
 | `project-decisions.md` | Proposed, approved, superseded and open decisions |
 | `evidence/README.md` | Research and workshop evidence references |
 | `delivery/next-steps.md` | Current smallest next increment and blockers, not a duplicate Jira backlog |
+| `delivery/genie-enrichment-closure-2026-12-14.md` | Current exploratory closure, interpretation rules and proposed Q3 validation |
 | `agent/companion.md` | CX Project Companion read/write operating rules |
 | `migration/RESET.md` | Exact previous main head for recovery |
